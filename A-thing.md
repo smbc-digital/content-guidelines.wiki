@@ -1,3 +1,0 @@
-## Things and stuff
-
-[Home](/)
