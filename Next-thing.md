@@ -1,3 +1,3 @@
 ## Things and stuff
 
-(Home)[/]
+[Home](/)
