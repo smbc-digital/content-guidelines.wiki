@@ -8,3 +8,4 @@ We want as many people as possible to be able to use our documents. For example,
 - make document titles clear and meaningful
 - use descriptive link text so people understand the purpose of each link
 - avoid writing instructions that rely on visual cues
+- avoid writing in colours that don't have a clear contrast
