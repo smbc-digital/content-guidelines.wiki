@@ -9,3 +9,30 @@ We want as many people as possible to be able to use our documents. For example,
 - use descriptive link text so people understand the purpose of each link
 - avoid writing instructions that rely on visual cues
 - avoid writing in colours that don't have a clear contrast
+
+## Tips for writing a document that will be converted into a PDF
+
+### Font
+
+Use a font size, no smaller than 12 and a sans-serif font such as Arial
+
+Avoid italics and underline
+
+Avoid dashes, use commas to separate your sentences
+
+
+### Text layout
+
+Keep text layout as simple as possible, for example, avoid using text boxes. Complex layouts make it harder to convert into a PDF and you may lose context.
+
+### Headings
+
+Use paragraph and heading styles, such as ‘Heading 1’, to define the document’s structural elements, do not just change the font size and make it bold.
+
+### Lists
+
+Use the bullets and numbering tool to create lists; do not use the TAB key to format a list or create a table.
+
+### Alternative text
+
+Add text descriptions ('alternative text' or 'alt text') to graphics that have meaningful content.
