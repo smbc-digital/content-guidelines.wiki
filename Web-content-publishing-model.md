@@ -1,9 +1,9 @@
-Some content may be just a small change or update which could be pair written with the SME and made live in the same session, New content should go through the process below:
+Some content may be just a small change or update which could be pair written with the subject matter expert (SME) and made live in the same session. New content should go through the process below:
 
 ## Discovery 
 
 - who needs to be involved in the creation of the content?
-- identify a Subject Matter Expert (SME)
+- identify a SME
 - identify any deadlines
 - what content is involved in the process and how is it delivered to users? 
 - what is the impact of not having or having the current content?
