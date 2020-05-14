@@ -2,14 +2,9 @@ Our voice is consistent across the council so that when a person accesses differ
 
 ## Our voice is: 
 
-specific and direct 
-
-informative  
-
-clear and concise 
-
-incisive (friendliness can lead to a lack of precision and unnecessary words) – but human (not a faceless machine) 
-
-serious but not pompous  
-
-emotionless – adjectives can be subjective and make the text sound more emotive and like spin 
+- specific and direct 
+- informative  
+- clear and concise 
+- incisive (friendliness can lead to a lack of precision and unnecessary words) – but human (not a faceless machine) 
+- serious but not pompous  
+- emotionless – adjectives can be subjective and make the text sound more emotive and like spin 
