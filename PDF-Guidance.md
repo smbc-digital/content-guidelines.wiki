@@ -10,6 +10,17 @@ We want as many people as possible to be able to use our documents. For example,
 - avoid writing instructions that rely on visual cues
 - avoid writing in colours that don't have a clear contrast
 
+Documents like PDFs make content harder to access, they can be: 
+
+- they can be expensive to download 
+- hard to read on a mobile phone 
+- difficult to keep up to date 
+- difficult to use with assistive technology 
+
+difficult to use with assistive technology 
+
+If you do need to publish a document, it should be in addition to a web page. 
+
 ## Tips for writing a document that will be converted into a PDF
 
 ### Font
