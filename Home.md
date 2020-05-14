@@ -20,3 +20,13 @@ Meeting that need means being:
 - specific
 - informative
 - clear and to the point
+
+## Content Design
+
+Great content is about getting:
+
+- the right content​​
+- to the right people​​
+- in the right place​​
+- at the right time time​​​
+- in the right format
