@@ -1,6 +1,14 @@
 Welcome to the Stockport Council content-guidelines wiki!
 
-Our guidance on writing for STOCKPORT.GOV.UK is based on research into how people read online and how people use STOCKPORT.GOV.UK.
+Our aim is to make sure that our website is consistently clear, informative and accessible, to do this we:
+
+- write content in a way that our users understand
+- fix any broken links and blockages our users may face
+- create seamless user journeys
+- remove the content that isn’t valuable and improving the content that is
+- make sure existing content is up to date and reliable
+
+Our guidance on writing for Stockport.gov.uk is based on research into how people read online and how people use our website.
 
 ## Meet the user need
 
