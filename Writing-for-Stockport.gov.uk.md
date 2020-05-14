@@ -9,7 +9,7 @@ This helps people find what they need quickly and absorb it effortlessly. The ma
 
 ## Use words readers easily recognise and understand​
 
-Use evidence to use the language our residents and business are using not our council jargon which can be difficult for users to understand.
+Use evidence to write in the language our residents and business are using not our council jargon which can be difficult for users to understand.
 
 Don’t use formal or long words when easy or short ones will do. Use ‘buy’ instead of ‘purchase’, ‘help’ instead of 'assist’, ‘about’ instead of ‘approximately’ and ‘like’ instead of ‘such as’. We also lose trust from people if we write  government ‘buzzwords’ and jargon. Often, these words are too general and vague and can lead to misinterpretation or empty, meaningless text.
 
