@@ -17,6 +17,8 @@ Don’t use formal or long words when easy or short ones will do. Use ‘buy’ 
 
 When you use a longer word (8 or 9 letters), users are more likely to skip shorter words (3, 4 or 5 letters) that follow it. So if you use longer, more complicated words, readers will skip more. Keep it simple.
 
+Make your average sentence 15 words. Every extra 100 words on the page increases a persons cognitive load (mental effort) by 11% (Content Design – Sarah Richards).
+
 For example:
 “The recently implemented categorical standardisation procedure on waste oil should not be applied before 1 January 2015.”
 
