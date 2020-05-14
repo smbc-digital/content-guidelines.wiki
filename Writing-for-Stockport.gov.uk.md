@@ -88,6 +88,9 @@ Don’t use “click” when talking about user interfaces because not all users
 - etc can usually be avoided. Try using ‘for example’ or ‘such as’ or ‘like’ or ‘including’. Never use etc at the end of a list starting with these words.
 
 - ie - used to clarify a sentence - is not always well understood. Try (re)writing sentences to avoid the need to use it. If that is not possible, use an alternative such as ‘meaning’ or ‘that is’.
-- use ‘really easy’ or ‘simple process’
 
 See [GOV.UK a-Z style guide](https://www.gov.uk/guidance/style-guide/a-to-z-of-gov-uk-style).
+
+## ‘really easy’ or ‘simple process’
+
+Don't use words that describe a users experience - not everyone may find it easy or simple and this can cause frustration.
