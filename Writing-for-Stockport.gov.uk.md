@@ -81,6 +81,12 @@ Block capitals indicate shouting in common online usage. We are in local governm
 
 Don’t use “click” when talking about user interfaces because not all users click. Use “select”
 
+## Contractions
+
+Avoid negative contractions like can’t and don’t. Many users find them harder to read, or misread them as the opposite of what they say. Use cannot, instead of can’t.
+
+Avoid should’ve, could’ve, would’ve, they’ve too. These can also be hard to read.
+
 ## e.g., etc… or ie​​
 
 - eg can sometimes be read aloud as ‘egg’ by screen reading software. Instead use ‘for example’ or ‘such as’ or ‘like’ or ‘including’ - whichever works best in the specific context.
