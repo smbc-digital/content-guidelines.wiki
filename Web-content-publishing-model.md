@@ -46,7 +46,7 @@ Some content may be just a small change or update which could be pair written wi
 
 - connectivity tasks - short URLs, redirects, search engine, analytics
 - make content live to the public 
-- handover to Service responsibility of maintaining content 
+- handover to service responsibility of maintaining content 
 - set retention period for new content 
 - support service to create maintenance plan and plan for removal if necessary
 - draft, archive or delete old content, including associated media
