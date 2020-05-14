@@ -12,10 +12,9 @@ We want as many people as possible to be able to use our documents. For example,
 
 Documents like PDFs make content harder to access, they can be: 
 
-- they can be expensive to download 
+- expensive to download 
 - hard to read on a mobile phone 
 - difficult to keep up to date 
-- difficult to use with assistive technology 
 - difficult to use with assistive technology 
 
 If you do need to publish a document, it should be in addition to a web page. 
