@@ -6,7 +6,7 @@ So why is it important that we don’t use complex language, jargon, metaphors
 
 ### Functional illiteracy
 
-According to the [Literacy Trust](https://literacytrust.org.uk/parents-and-families/adult-literacy/) 16.4% of adults in England, or 7.1 million people, can be described as having 'very poor literacy skills.' They can understand short straightforward texts on familiar topics accurately and independently, and obtain information from everyday sources, but reading information from unfamiliar sources, or on unfamiliar topics, could cause problems. This is also known as being functionally illiterate.​
+According to the [UK National Literacy Trust](https://literacytrust.org.uk/parents-and-families/adult-literacy/) 16.4% of adults in England, or 7.1 million people, can be described as having 'very poor literacy skills.' They can understand short straightforward texts on familiar topics accurately and independently, and obtain information from everyday sources, but reading information from unfamiliar sources, or on unfamiliar topics, could cause problems. This is also known as being functionally illiterate.​
 
 Many adults are reluctant to admit to their literacy difficulties and ask for help. One of the most important aspects of supporting adults with low literacy levels is to increase their self-esteem.  By making our services unnecessarily complex we are excluding people who have every right to access our services.  That's not on them, that’s on us.​
 
